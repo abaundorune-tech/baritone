@@ -1,0 +1,51 @@
+   Compiling baritone-offline-preview v0.1.0 (/workspace/scratch/77ccdbe07b99/offline-integration/baritone)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.03s
+     Running unittests src/lib.rs (target/debug/deps/baritone_offline_preview-5f36f050af8417cf)
+
+running 16 tests
+test goals::tests::composite_selects_min ... ok
+test goals::tests::block_includes_vertical ... ok
+test goals::tests::invalid_and_extreme_values ... ok
+test goals::tests::xz_ignores_height_and_matches_octile ... ok
+test goals::tests::near_radius_and_overflow ... ok
+test goals::tests::octile_symmetry ... ok
+test goals::tests::y_level_exact ... ok
+test preview::tests::around_wall ... ok
+test preview::tests::blocked ... ok
+test preview::tests::capped ... ok
+test preview::tests::diagonal ... ok
+test preview::tests::equal_endpoints ... ok
+test preview::tests::invalid_map ... ok
+test preview::tests::no_corner_cut ... ok
+test preview::tests::outside ... ok
+test preview::tests::deterministic ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/route-preview.rs (target/debug/deps/route_preview-94cea9a17c0dcfd4)
+
+running 5 tests
+test tests::malformed ... ok
+test tests::good ... ok
+test tests::no_route ... ok
+test tests::repeated_marks ... ok
+test tests::maximum ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/cli.rs (target/debug/deps/cli-0f7e16e1a7dbc2c7)
+
+running 4 tests
+test bad_input ... ok
+test disconnected ... ok
+test output_and_exit ... ok
+test too_large ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests baritone_offline_preview
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
