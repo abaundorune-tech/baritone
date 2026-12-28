@@ -1,0 +1,9 @@
+[package]
+name = "baritone-offline-preview"
+version = "0.1.0"
+edition = "2021"
+license = "LGPL-3.0-or-later"
+description = "Port of Baritone goal math with bounded offline route previews"
+repository = "https://github.com/abaundorune-tech/baritone"
+[lib]
+path = "src/lib.rs"
